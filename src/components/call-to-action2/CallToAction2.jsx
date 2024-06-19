@@ -8,7 +8,7 @@ function CallToAction2() {
           Need a Fitness Trainer?
         </h4>
         <p className="text-2xl font-bold text-white">
-          <span className="text-red">Call:</span> (+98-21) 22542971
+          <span className="text-red">Call:</span> (+974) 70165182
         </p>
         <TertiaryButton>Purchase now</TertiaryButton>
       </div>
