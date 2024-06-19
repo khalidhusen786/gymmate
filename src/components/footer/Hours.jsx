@@ -6,13 +6,13 @@ function Hours() {
       </h4>
       <ul className="space-y-5 font-medium text-gray-300">
         <li>
-          <span className="font-semibold">Monday – Friday: </span>7:00 - 21:00
+          <span className="font-semibold">Saturday – Thursday: </span>9:00 - 17:00
         </li>
-        <li>
+        {/* <li>
           <span className="font-semibold">Saturday: </span>7:00 - 16:00
-        </li>
+        </li> */}
         <li>
-          <span className="font-semibold">Sunday: </span>Closed
+          <span className="font-semibold">Friday: </span>Closed
         </li>
       </ul>
     </div>

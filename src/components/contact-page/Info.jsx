@@ -16,34 +16,32 @@ function Info() {
       </p>
       <div className="grid 2xl:grid-cols-2 2xl:gap-y-8">
         <div>
-          <h4 className={headingStyles}>Tehran, Iran</h4>
+          <h4 className={headingStyles}>Doha, Qatar</h4>
           <address className="font-medium not-italic text-gray-300">
-            7th Golestan St,
-            <br /> Pasdaran St, Tehran
+            Al Kharaitiyat
+            <br /> Umm Salal Mohammed
           </address>
         </div>
         <div>
           <h4 className={headingStyles}>Opening Hours</h4>
           <p className="whitespace-nowrap font-medium text-gray-300">
-            Mon to Fri: 7:30 am — 1:00 am
+          Sat – Thu: 9:00 am — 12:00 pm
           </p>
-          <p className="whitespace-nowrap font-medium text-gray-300">
-            Mon to Fri: 7:30 am — 1:00 am
-          </p>
+         
         </div>
         <div>
           <h4 className={headingStyles}>Information</h4>
           <a
-            href="tel:+98-21-225-429-71"
+            href="tel:+974-70165182"
             className="block font-medium text-gray-300"
           >
-            +98-21-225-429-71
+            +974-70165182
           </a>
           <a
-            href="mailto:example@gymate.com"
+            href="mailto:sales@desertbyte.qa"
             className="block font-medium text-gray-300"
           >
-            example@gymate.com
+            sales@desertbyte.qa
           </a>
         </div>
         <div>

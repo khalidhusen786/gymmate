@@ -27,6 +27,7 @@ function Sidebar({ isSidebarOpen, handleToggleSidebar }) {
     >
       <header>
         <Logo size="w-32" type="black" />
+        
         <CloseButton onClick={handleToggleSidebar} />
       </header>
       <section className="space-y-4">

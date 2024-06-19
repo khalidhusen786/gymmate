@@ -4,18 +4,9 @@ function Copyright() {
   return (
     <div className="font-medium text-gray-300">
       <p className=" ">
-        Privacy Policy | &copy; <span>{new Date().getFullYear()}</span> Gymat
+        Privacy Policy | &copy; <span>{new Date().getFullYear()}</span> DesertByte IT Solutions
       </p>
-      <p>
-        Designed by{" "}
-        <Link
-          to="https://www.radiustheme.com/"
-          target="_blank"
-          className="focus text-red"
-        >
-          RadiusTheme
-        </Link>
-      </p>
+     
     </div>
   );
 }
